@@ -1,0 +1,30 @@
+[
+  {
+    "session_id": "s1_einstein_followups",
+    "turns": [
+      {"q": "Where did Einstein work after leaving Germany?",
+       "answers": ["Institute for Advanced Study", "IAS", "Princeton"],
+       "supporting_doc_ids": ["wiki_einstein", "wiki_ias"]},
+      {"q": "Who founded that institute and which other faculty did it have?",
+       "answers": ["John von Neumann", "Kurt Godel", "Kurt Gödel"],
+       "supporting_doc_ids": ["wiki_ias"]},
+      {"q": "What happened to his brain after he died?",
+       "answers": ["Thomas Harvey", "removed during autopsy", "removed by Thomas Harvey"],
+       "supporting_doc_ids": ["wiki_einstein"]}
+    ]
+  },
+  {
+    "session_id": "s2_curie_followups",
+    "turns": [
+      {"q": "Which two elements did Marie Curie discover?",
+       "answers": ["polonium and radium", "polonium, radium"],
+       "supporting_doc_ids": ["wiki_curie"]},
+      {"q": "Did her family win any other Nobel Prizes?",
+       "answers": ["Irene Joliot-Curie", "Pierre Curie"],
+       "supporting_doc_ids": ["wiki_curie"]},
+      {"q": "What likely caused her death?",
+       "answers": ["radiation", "long exposure to radiation"],
+       "supporting_doc_ids": ["wiki_curie"]}
+    ]
+  }
+]
